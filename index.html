@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mapa do Recomeço 2027 | Planilha + Método para começar o ano no verde</title>
+<meta name="theme-color" content="#16A34A">
+<link rel="preload" href="img/mockup-principal.webp" as="image">
+<style>
+@font-face{font-family:P;font-weight:400;font-display:swap;src:url(fonts/pj-400.woff2) format('woff2')}@font-face{font-family:P;font-weight:600;font-display:swap;src:url(fonts/pj-600.woff2) format('woff2')}@font-face{font-family:P;font-weight:700;font-display:swap;src:url(fonts/pj-700.woff2) format('woff2')}@font-face{font-family:P;font-weight:800;font-display:swap;src:url(fonts/pj-800.woff2) format('woff2')}
+*{box-sizing:border-box}body{margin:0;font-family:P,sans-serif;color:#0F172A;background:#fff}img{max-width:100%;display:block}
+.w{max-width:560px;margin:0 auto;padding:0 18px}
+.top{background:#15803D;color:#fff;text-align:center;font-size:12.5px;font-weight:700;padding:8px 10px;display:flex;justify-content:center;gap:18px;flex-wrap:wrap}
+section{padding:40px 0}
+h1{font-size:32px;line-height:1.12;font-weight:800;text-align:center;margin:12px 0 6px;letter-spacing:-.6px}
+h2{font-size:26px;line-height:1.18;font-weight:800;text-align:center;margin:0 0 10px;letter-spacing:-.4px;text-transform:uppercase}
+.g{color:#16A34A}.y{color:#FDE047}
+.tag{display:table;margin:0 auto;background:#DCFCE7;color:#166534;font-size:12px;font-weight:800;letter-spacing:.5px;padding:6px 14px;border-radius:99px}
+.lead{text-align:center;font-size:15.5px;line-height:1.55;color:#334155;margin:0 0 16px}
+.ck{list-style:none;padding:0;margin:14px 0;display:flex;flex-direction:column;gap:8px}.ck li{display:flex;gap:10px;font-size:15px;line-height:1.4}.ck li:before{content:"✓";flex:none;width:22px;height:22px;border-radius:99px;background:#16A34A;color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
+.btn{display:block;width:100%;text-align:center;background:#16A34A;color:#fff;font-weight:800;font-size:17px;padding:18px 14px;border-radius:14px;text-decoration:none;box-shadow:0 8px 22px rgba(22,163,74,.3);text-transform:uppercase;animation:pulse 2s infinite;border:0;cursor:pointer}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.025)}}
+.mini{text-align:center;font-size:12.5px;color:#64748B;margin-top:10px}
+.blue{background:linear-gradient(180deg,#15803D,#166534);color:#fff}.blue h2{color:#fff}.blue .lead{color:#DCFCE7}
+.gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}.gal img{border-radius:12px;border:1px solid #E2E8F0;box-shadow:0 6px 18px rgba(15,23,42,.08);background:#fff;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top}
+.gal3{grid-template-columns:1fr 1fr 1fr}
+.flow{display:flex;align-items:center;justify-content:center;gap:8px;margin:22px 0;font-size:13px;font-weight:700;text-align:center}.flow span{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:10px;padding:10px 8px;flex:1}.flow b{color:#16A34A}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.feat div{border:1px solid #E2E8F0;border-radius:14px;padding:14px}.feat .i{font-size:24px}.feat b{display:block;color:#15803D;font-size:14.5px;margin:6px 0 4px}.feat p{margin:0;font-size:13px;color:#475569;line-height:1.45}
+.urg{background:#FACC15;color:#0F172A;text-align:center;padding:26px 18px}.urg h2{margin:0}.urg p{margin:6px 0 0;font-weight:700}
+.pain{background:#FEF2F2}.pain h2{color:#B91C1C}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.vs div{border-radius:14px;padding:14px;font-size:14px;line-height:1.7}.vs .a{background:#fff;border:1px solid #FECACA;color:#991B1B}.vs .b{background:#F0FDF4;border:1px solid #BBF7D0;color:#166534}.vs b{display:block;font-size:15px;margin-bottom:4px}
+.ideal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}.ideal div{background:#fff;border-radius:12px;padding:12px;font-size:13.5px;font-weight:700;display:flex;gap:8px;line-height:1.35;color:#0F172A}
+.box{border:2px solid #16A34A;border-radius:20px;overflow:hidden;margin-top:16px}.box .h{background:#16A34A;color:#fff;text-align:center;font-weight:800;padding:8px;font-size:13px;letter-spacing:.5px}.box .c{padding:18px}
+.bon{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}.bon div{border:1px solid #E2E8F0;border-radius:16px;overflow:hidden;background:#fff}.bon img{aspect-ratio:1;object-fit:contain;width:100%;background:#fff}.bon .t{padding:10px}.bon small{font-size:11px;font-weight:800;color:#16A34A}.bon b{display:block;font-size:13.5px;margin:2px 0 4px;line-height:1.3}.bon p{margin:0;font-size:12px;color:#475569;line-height:1.4}.bon .v{margin-top:6px;font-size:12px}.bon .v s{color:#94A3B8}.bon .v strong{color:#16A34A}
+.sum{background:#F8FAFC;border-radius:14px;padding:14px;margin-top:16px;font-size:14px}.sum div{display:flex;justify-content:space-between;padding:4px 0}.sum .t{border-top:1px solid #E2E8F0;margin-top:6px;padding-top:8px;font-weight:800}
+.plans{display:flex;flex-direction:column;gap:16px;margin-top:16px}
+.plan{border:1px solid #E2E8F0;border-radius:20px;padding:20px;text-align:center}.plan h3{margin:0 0 10px;font-size:20px;color:#15803D}
+.plan.best{border:3px solid #16A34A;position:relative;box-shadow:0 14px 34px rgba(22,163,74,.18)}.plan.best .rb{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#16A34A;color:#fff;font-size:12px;font-weight:800;padding:5px 14px;border-radius:99px;white-space:nowrap}
+.plan .ck{text-align:left}.plan .old{color:#94A3B8;font-size:14px}.plan .new{font-size:42px;font-weight:800;color:#15803D;letter-spacing:-1px;line-height:1.1}.plan .eco{display:inline-block;background:#DCFCE7;color:#166534;font-size:12px;font-weight:800;padding:4px 10px;border-radius:99px;margin:6px 0 12px}
+.plan .btn.sec{background:#fff;color:#15803D;border:2px solid #16A34A;box-shadow:none;animation:none;font-size:14px;padding:14px}
+.timer{display:table;margin:0 auto 12px;background:#FEF2F2;border:1px solid #FECACA;color:#B91C1C;border-radius:10px;padding:7px 14px;font-size:13px;font-weight:700}.timer b{font-variant-numeric:tabular-nums}
+.gar{display:flex;gap:16px;align-items:center}.gar .s{flex:none;width:110px;height:110px;border-radius:99px;background:radial-gradient(circle,#FDE047,#CA8A04);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#0F172A;font-weight:800;border:4px solid #fff;box-shadow:0 0 0 3px #CA8A04}.gar .s b{font-size:36px;line-height:1}.gar .s span{font-size:12px}.gar h3{margin:0 0 6px;font-size:20px}.gar p{margin:0;font-size:14px;color:#475569;line-height:1.5}
+.faq details{border-bottom:1px solid #E2E8F0;padding:14px 2px}.faq summary{font-weight:700;font-size:15px;cursor:pointer}.faq p{margin:8px 0 0;font-size:14px;color:#475569;line-height:1.5}
+footer{text-align:center;font-size:12px;color:#94A3B8;padding:24px 18px 40px}
+.test{position:fixed;bottom:8px;right:8px;background:#F59E0B;color:#fff;font:800 10px P,sans-serif;letter-spacing:1px;padding:4px 8px;border-radius:6px;z-index:9}
+</style>
+</head>
+<body>
+<div class="top"><span>⚡ Preço de lançamento por tempo limitado</span><span>🔒 Compra 100% segura</span></div>
+
+<!-- HERO -->
+<section style="padding-top:24px"><div class="w">
+ <span class="tag">🗺️ PLANILHA + MÉTODO PARA 2027</span>
+ <h1>MAPA DO RECOMEÇO <span class="g">2027</span></h1>
+ <p class="lead" style="font-weight:700;color:#0F172A;font-size:17px;margin-bottom:14px">Para você parar de ver o salário sumir e começar o ano no verde</p>
+ <img src="img/mockup-principal.webp" alt="Mapa do Recomeço 2027 com bônus">
+ <p class="lead" style="margin-top:16px">Você recebe a <b>planilha automática</b> e o <b>método em 3 passos</b> para descobrir para onde vai o seu dinheiro, colocar as contas de janeiro no radar e chegar ao fim do mês com sobra.</p>
+ <ul class="ck"><li>Planilha pronta: é só preencher, ela calcula sozinha</li><li>Painel do ano inteiro em uma tela</li><li>Funciona no celular e no computador</li><li><b>Só 15 minutos por semana</b></li></ul>
+ <a class="btn" href="#planos">Quero o meu Mapa</a>
+ <p class="mini">Pagamento único · Acesso na hora · Excel e Google Planilhas<br>Você recebe tudo na hora, direto no seu 📩 e-mail.</p>
+</div></section>
+
+<!-- GALERIA 1 -->
+<section class="blue"><div class="w">
+ <h2>Veja o que você vai receber <span class="y">na prática</span></h2>
+ <p class="lead">Tudo já vem pronto, organizado e explicado.</p>
+ <div class="gal"><img src="img/painel.webp" alt="" loading="lazy"><img src="img/evol.webp" alt="" loading="lazy"><img src="img/capaguia.webp" alt="" loading="lazy"><img src="img/passo1.webp" alt="" loading="lazy"></div>
+</div></section>
+<section style="padding:0"><div class="w">
+ <div class="flow"><span>Anota o que entra e sai</span><b>→</b><span>A planilha calcula</span><b>→</b><span>Você vê onde cortar</span></div>
+</div></section>
+<section style="padding-top:0"><div class="w">
+ <div class="gal gal3"><img src="img/guia-2.webp" alt="" loading="lazy"><img src="img/cal-1.webp" alt="" loading="lazy"><img src="img/metas-1.webp" alt="" loading="lazy"></div>
+</div></section>
+
+<!-- RECURSOS -->
+<section style="padding-top:0"><div class="w">
+ <h2>O Mapa do Recomeço <span class="g">possui:</span></h2>
+ <div class="feat">
+  <div><span class="i">📊</span><b>Painel automático</b><p>Você lança os gastos e o painel mostra quanto entrou, saiu e sobrou.</p></div>
+  <div><span class="i">🗂️</span><b>12 meses organizados</b><p>Uma aba para cada mês, com categorias prontas.</p></div>
+  <div><span class="i">🎯</span><b>Metas de 2027</b><p>Diz quanto guardar por mês para chegar no seu objetivo.</p></div>
+  <div><span class="i">📅</span><b>Contas de janeiro</b><p>IPVA, IPTU e material escolar no radar antes de chegar.</p></div>
+ </div>
+ <a class="btn" href="#planos">Quero o meu Mapa agora</a>
+</div></section>
+
+<div class="urg"><h2>Aproveite o preço de lançamento</h2><p>Por tempo limitado</p></div>
+
+<!-- DOR -->
+<section class="pain"><div class="w">
+ <h2>Por que o salário <span style="color:#0F172A">sempre acaba antes do mês?</span></h2>
+ <p class="lead">Você trabalha o mês inteiro. O salário cai, paga as contas, e no dia 15 já não sabe para onde foi. Aí vem a fatura, o aperto, e a promessa de novo: <b>"mês que vem eu me organizo".</b></p>
+ <p class="lead"><b>Não é que você ganha pouco.</b> É que, sem anotar, o dinheiro escapa em gastos pequenos, juros do cartão e contas que pegam de surpresa. E janeiro está chegando com IPVA, IPTU, material escolar e a fatura de dezembro, tudo junto.</p>
+ <div class="vs"><div class="a"><b>❌ Sem o mapa</b>Fatura no susto<br>Salário some no dia 15<br>Janeiro no vermelho<br>Meta para "ano que vem"</div><div class="b"><b>✅ Com o mapa</b>Tudo no radar<br>Sabe para onde vai cada real<br>Janeiro planejado<br>Meta saindo do papel</div></div>
+ <a class="btn" href="#planos">Quero começar 2027 no verde</a>
+</div></section>
+
+<!-- GALERIA 2 -->
+<section style="padding-bottom:10px"><div class="w">
+ <h2>Tudo pronto, <span class="g">é só abrir e usar</span></h2>
+ <div class="gal gal3"><img src="img/rendas-01.webp" alt="" loading="lazy"><img src="img/rendas-03.webp" alt="" loading="lazy"><img src="img/tut-1.webp" alt="" loading="lazy"><img src="img/guia-1.webp" alt="" loading="lazy"><img src="img/guia-3.webp" alt="" loading="lazy"><img src="img/tut-2.webp" alt="" loading="lazy"></div>
+</div></section>
+
+<!-- IDEAL -->
+<section class="blue"><div class="w">
+ <h2>Este mapa é ideal para você que deseja:</h2>
+ <div class="ideal"><div>✅ Saber para onde vai cada real</div><div>✅ Parar de abrir a fatura com medo</div><div>✅ Pagar as contas de janeiro sem susto</div><div>✅ Sair do vermelho com um plano simples</div><div>✅ Montar a reserva de emergência</div><div>✅ Tirar a meta de 2027 do papel</div></div>
+</div></section>
+
+<!-- O QUE RECEBE -->
+<section><div class="w">
+ <h2>Tudo que você vai receber</h2>
+ <div class="box"><div class="h">ACESSO IMEDIATO</div><div class="c">
+  <img src="img/mockup-caixa.webp" alt="" loading="lazy" style="margin:0 auto 10px">
+  <ul class="ck"><li>Planilha Mapa do Recomeço 2027</li><li>Guia do Método em 3 Passos</li><li>Painel do ano, 12 meses e categorias prontas</li><li>Funciona no Excel e no Google Planilhas</li></ul>
+  <p class="mini">Você recebe tudo na hora, direto no seu 📩 e-mail.</p>
+ </div></div>
+</div></section>
+
+<!-- BONUS -->
+<section style="padding-top:0"><div class="w">
+ <h2>E não para por aí… <span class="g">tem mais!</span></h2>
+ <p class="lead"><i>Você também vai receber…</i></p>
+ <span class="tag" style="background:#FEF3C7;color:#B45309">🔥 4 BÔNUS EXCLUSIVOS</span>
+ <div class="bon">
+  <div><img src="img/bonus-1.webp" alt="" loading="lazy"><div class="t"><small>BÔNUS #1</small><b>12 Rendas Extras para 2027</b><p>12 mini-aulas para ganhar mais começando de casa.</p><div class="v"><s>R$ 27</s> <strong>GRÁTIS</strong></div></div></div>
+  <div><img src="img/bonus-2.webp" alt="" loading="lazy"><div class="t"><small>BÔNUS #2</small><b>Calendário das Contas de Janeiro</b><p>IPVA, IPTU, matrícula e material no radar.</p><div class="v"><s>R$ 19</s> <strong>GRÁTIS</strong></div></div></div>
+  <div><img src="img/bonus-3.webp" alt="" loading="lazy"><div class="t"><small>BÔNUS #3</small><b>Mapa de Metas 2027</b><p>Imprimível, para acompanhar o ano todo.</p><div class="v"><s>R$ 17</s> <strong>GRÁTIS</strong></div></div></div>
+  <div><img src="img/bonus-4.webp" alt="" loading="lazy"><div class="t"><small>BÔNUS #4</small><b>Tutorial da Planilha</b><p>Passo a passo para começar a usar em minutos.</p><div class="v"><s>R$ 11</s> <strong>GRÁTIS</strong></div></div></div>
+ </div>
+ <div class="sum"><div><span>Planilha + Guia do Método</span><span>R$ 104,00</span></div><div><span>4 bônus exclusivos</span><span>R$ 74,00</span></div><div class="t"><span>Total</span><span><s>R$ 178,00</s></span></div></div>
+ <p class="mini">Os 4 bônus estão inclusos no Plano Completo.</p>
+</div></section>
+
+<!-- PLANOS -->
+<section id="planos" style="background:#F8FAFC"><div class="w">
+ <div class="timer">⏰ Última chance: oferta termina em <b id="tm">15:00</b></div>
+ <h2>Escolha a melhor opção para você:</h2>
+ <div class="plans">
+  <div class="plan"><h3>Plano Básico</h3>
+   <img src="img/basico.webp" alt="" loading="lazy" style="width:70%;margin:0 auto 8px">
+   <ul class="ck"><li>Planilha Mapa do Recomeço 2027</li><li>Tutorial da Planilha</li></ul>
+   <div class="old">de <s>R$ 67,00</s> por:</div><div class="new" style="font-size:34px">R$ 17,90</div>
+   <a class="btn sec" href="#" onclick="buy('b');return false">Quero somente o básico</a>
+  </div>
+   <div class="plan best"><span class="rb">⭐ MAIS VENDIDO</span><h3>Plano Completo</h3>
+   <img src="img/mockup-principal.webp" alt="" loading="lazy" style="margin-bottom:8px">
+   <ul class="ck"><li>Planilha Mapa do Recomeço 2027</li><li>Guia do Método em 3 Passos</li><li><span><b>Bônus #1:</b> 12 Rendas Extras para 2027</span></li><li><span><b>Bônus #2:</b> Calendário das Contas de Janeiro</span></li><li><span><b>Bônus #3:</b> Mapa de Metas 2027</span></li><li><span><b>Bônus #4:</b> Tutorial da Planilha</span></li></ul>
+   <div class="old">de <s>R$ 178,00</s> por:</div><div class="new">R$ 24,90</div><div class="eco">Você economiza R$ 153,10</div>
+   <a class="btn" href="#" onclick="buy('c');return false">Quero o plano completo</a>
+  </div>
+</div></div></section>
+
+<!-- GARANTIA -->
+<section><div class="w"><div class="gar"><div class="s"><b>7</b><span>DIAS</span></div><div><h3>Garantia de 7 dias, risco zero</h3><p>Entre, veja tudo e comece a usar. Se não for para você, é só pedir e devolvemos 100% do seu dinheiro. Sem perguntas.</p></div></div></div></section>
+
+<!-- FAQ -->
+<section style="padding-top:0"><div class="w faq">
+ <h2>Perguntas frequentes</h2>
+ <details><summary>Não entendo nada de Excel. Vou conseguir?</summary><p>Vai. A planilha já vem pronta e tem um tutorial passo a passo. Você só preenche os valores.</p></details>
+ <details><summary>Funciona no celular?</summary><p>Sim. Abre no app do Excel ou do Google Planilhas, no celular ou no computador.</p></details>
+ <details><summary>É mensalidade?</summary><p>Não. É pagamento único.</p></details>
+ <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, você recebe o acesso por e-mail.</p></details>
+ <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Pede o reembolso e recebe 100% de volta.</p></details>
+ <a class="btn" href="#planos" style="margin-top:20px">Quero o meu Mapa</a>
+</div></section>
+
+<footer>Mapa do Recomeço 2027 · Todos os direitos reservados<br>Este produto não garante resultados financeiros. Os resultados dependem do uso de cada pessoa.</footer>
+<script>
+var LINK={c:'https://pay.kiwify.com.br/AnO54bZ',b:'https://pay.kiwify.com.br/63MMfNn'};
+function buy(p){location.href=LINK[p]+(location.search||'')}
+(function(){var s=900,e=document.getElementById('tm');setInterval(function(){s=s>0?s-1:0;e.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000)})();
+</script>
+</body>
+</html>
