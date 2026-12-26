@@ -43,7 +43,7 @@ h2{font-size:26px;line-height:1.18;font-weight:800;text-align:center;margin:0 0 
 .faq details{border-bottom:1px solid #E2E8F0;padding:14px 2px}.faq summary{font-weight:700;font-size:15px;cursor:pointer}.faq p{margin:8px 0 0;font-size:14px;color:#475569;line-height:1.5}
 footer{text-align:center;font-size:12px;color:#94A3B8;padding:24px 18px 40px}
 .test{position:fixed;bottom:8px;right:8px;background:#F59E0B;color:#fff;font:800 10px P,sans-serif;letter-spacing:1px;padding:4px 8px;border-radius:6px;z-index:9}
-.gar2{text-align:center;max-width:520px;margin:0 auto}.gar2 svg{width:190px;height:190px;margin:0 auto 18px;display:block;filter:drop-shadow(0 8px 12px rgba(120,80,5,.3))}.gar2 h3{margin:0 0 8px}</style>
+.gar2{text-align:center;max-width:520px;margin:0 auto}.gar2 svg{width:190px;height:190px;margin:0 auto 18px;display:block;filter:drop-shadow(0 8px 12px rgba(120,80,5,.3))}.gar2 h3{margin:0 0 8px}.dep{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding:4px 2px 10px;scrollbar-width:none}.dep::-webkit-scrollbar{display:none}.dep img{flex:none;height:225px;width:auto!important;max-width:none!important;aspect-ratio:auto!important;object-fit:contain!important;border:0!important;background:none!important;border-radius:16px;scroll-snap-align:center;box-shadow:0 6px 16px rgba(0,0,0,.12)}</style>
 </head>
 <body>
 <div class="top"><span>⚡ Preço de lançamento por tempo limitado</span><span>🔒 Compra 100% segura</span></div>
@@ -56,7 +56,7 @@ footer{text-align:center;font-size:12px;color:#94A3B8;padding:24px 18px 40px}
  <img src="img/mockup-principal.webp" alt="Mapa do Recomeço 2027 com bônus">
  <p class="lead" style="margin-top:16px">Você recebe a <b>planilha automática</b> e o <b>método em 3 passos</b> para descobrir para onde vai o seu dinheiro, colocar as contas de janeiro no radar e chegar ao fim do mês com sobra.</p>
  <ul class="ck"><li>Planilha pronta: é só preencher, ela calcula sozinha</li><li>Painel do ano inteiro em uma tela</li><li>Funciona no celular e no computador</li><li><b>Só 15 minutos por semana</b></li></ul>
- <a class="btn" href="#planos">Quero o meu Mapa</a>
+ <a class="btn" href="#bonus">Quero o meu Mapa</a>
  <p class="mini">Pagamento único · Acesso na hora · Excel e Google Planilhas<br>Você recebe tudo na hora, direto no seu 📩 e-mail.</p>
 </div></section>
 
@@ -82,7 +82,7 @@ footer{text-align:center;font-size:12px;color:#94A3B8;padding:24px 18px 40px}
   <div><span class="i">🎯</span><b>Metas de 2027</b><p>Diz quanto guardar por mês para chegar no seu objetivo.</p></div>
   <div><span class="i">📅</span><b>Contas de janeiro</b><p>IPVA, IPTU e material escolar no radar antes de chegar.</p></div>
  </div>
- <a class="btn" href="#planos">Quero o meu Mapa agora</a>
+ <a class="btn" href="#bonus">Quero o meu Mapa agora</a>
 </div></section>
 
 <div class="urg"><h2>Aproveite o preço de lançamento</h2><p>Por tempo limitado</p></div>
@@ -93,7 +93,7 @@ footer{text-align:center;font-size:12px;color:#94A3B8;padding:24px 18px 40px}
  <p class="lead">Você trabalha o mês inteiro. O salário cai, paga as contas, e no dia 15 já não sabe para onde foi. Aí vem a fatura, o aperto, e a promessa de novo: <b>"mês que vem eu me organizo".</b></p>
  <p class="lead"><b>Não é que você ganha pouco.</b> É que, sem anotar, o dinheiro escapa em gastos pequenos, juros do cartão e contas que pegam de surpresa. E janeiro está chegando com IPVA, IPTU, material escolar e a fatura de dezembro, tudo junto.</p>
  <div class="vs"><div class="a"><b>❌ Sem o mapa</b>Fatura no susto<br>Salário some no dia 15<br>Janeiro no vermelho<br>Meta para "ano que vem"</div><div class="b"><b>✅ Com o mapa</b>Tudo no radar<br>Sabe para onde vai cada real<br>Janeiro planejado<br>Meta saindo do papel</div></div>
- <a class="btn" href="#planos">Quero começar 2027 no verde</a>
+ <a class="btn" href="#bonus">Quero começar 2027 no verde</a>
 </div></section>
 
 <!-- GALERIA 2 -->
@@ -119,7 +119,7 @@ footer{text-align:center;font-size:12px;color:#94A3B8;padding:24px 18px 40px}
 </div></section>
 
 <!-- BONUS -->
-<section style="padding-top:0"><div class="w">
+<section id="bonus" style="padding-top:0;scroll-margin-top:10px"><div class="w">
  <h2>E não para por aí… <span class="g">tem mais!</span></h2>
  <p class="lead"><i>Você também vai receber…</i></p>
  <span class="tag" style="background:#FEF3C7;color:#B45309">🔥 4 BÔNUS EXCLUSIVOS</span>
@@ -155,14 +155,25 @@ footer{text-align:center;font-size:12px;color:#94A3B8;padding:24px 18px 40px}
 <!-- GARANTIA -->
 <section><div class="w"><div class="gar2"><svg viewBox="0 0 220 220" role="img" aria-label="Selo de garantia de 7 dias"><defs><linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff3b0"/><stop offset=".3" stop-color="#e8b923"/><stop offset=".55" stop-color="#fbe58a"/><stop offset=".8" stop-color="#b57a08"/><stop offset="1" stop-color="#f1cd4a"/></linearGradient><path id="ar" d="M110 110m-74 0a74 74 0 0 1 148 0"/><path id="ab" d="M110 110m-85 0a85 85 0 0 0 170 0"/></defs><path d="M210.0 110.0L217.6 119.4L208.5 127.4L214.3 138.0L204.0 144.2L207.9 155.6L196.6 160.0L198.5 171.9L186.6 174.3L186.4 186.4L174.3 186.6L171.9 198.5L160.0 196.6L155.6 207.9L144.2 204.0L138.0 214.3L127.4 208.5L119.4 217.6L110.0 210.0L100.6 217.6L92.6 208.5L82.0 214.3L75.8 204.0L64.4 207.9L60.0 196.6L48.1 198.5L45.7 186.6L33.6 186.4L33.4 174.3L21.5 171.9L23.4 160.0L12.1 155.6L16.0 144.2L5.7 138.0L11.5 127.4L2.4 119.4L10.0 110.0L2.4 100.6L11.5 92.6L5.7 82.0L16.0 75.8L12.1 64.4L23.4 60.0L21.5 48.1L33.4 45.7L33.6 33.6L45.7 33.4L48.1 21.5L60.0 23.4L64.4 12.1L75.8 16.0L82.0 5.7L92.6 11.5L100.6 2.4L110.0 10.0L119.4 2.4L127.4 11.5L138.0 5.7L144.2 16.0L155.6 12.1L160.0 23.4L171.9 21.5L174.3 33.4L186.4 33.6L186.6 45.7L198.5 48.1L196.6 60.0L207.9 64.4L204.0 75.8L214.3 82.0L208.5 92.6L217.6 100.6Z" fill="url(#o)"/><circle cx="110" cy="110" r="92" fill="#8a5a05"/><circle cx="110" cy="110" r="89" fill="url(#o)"/><circle cx="110" cy="110" r="63" fill="#fffaf0" stroke="#8a5a05" stroke-width="2.500"/><g font-family="P,sans-serif" font-weight="800" text-anchor="middle" fill="#4a2f02"><text font-size="17" letter-spacing="3"><textPath href="#ar" startOffset="50%">GARANTIA</textPath></text><text font-size="13.500" letter-spacing="2"><textPath href="#ab" startOffset="50%">RISCO ZERO</textPath></text><text x="110" y="124" font-size="68" letter-spacing="-2" fill="#8a5a05">7</text><text x="110" y="148" font-size="20" letter-spacing="2">DIAS</text></g></svg><h3>Garantia de 7 dias, risco zero</h3><p>Entre, veja tudo e comece a usar. Se não for para você, é só pedir e devolvemos 100% do seu dinheiro. Sem perguntas.</p></div></div></section>
 
+<!-- DEPOIMENTOS -->
+<section style="padding-top:0;padding-bottom:30px"><div class="w">
+ <h2>Quem já usa, conta</h2>
+ <div class="dep" id="dep"><img src="img/print-1.webp" alt="Mensagem de cliente"><img src="img/print-2.webp" alt="Mensagem de cliente"><img src="img/print-3.webp" alt="Mensagem de cliente"></div>
+ <p class="mini" style="text-align:center">Arraste para o lado para ver mais</p>
+</div></section>
+
 <!-- FAQ -->
 <section style="padding-top:0"><div class="w faq">
  <h2>Perguntas frequentes</h2>
- <details><summary>Não entendo nada de Excel. Vou conseguir?</summary><p>Vai. A planilha já vem pronta e tem um tutorial passo a passo. Você só preenche os valores.</p></details>
+ <details><summary>Não entendo nada de Excel. Vou conseguir?</summary><p>Vai. A planilha já vem pronta e tem um tutorial passo a passo. Você só preenche os valores, e ela faz todas as contas sozinha.</p></details>
+ <details><summary>Ganho pouco. Vale a pena?</summary><p>Vale ainda mais. Quando o dinheiro é curto, cada gasto pesa. O Mapa mostra para onde ele está indo, para você cortar o que não faz falta.</p></details>
+ <details><summary>Estou endividado. Serve para mim?</summary><p>Serve. Você vê quanto entra, quanto sai e quanto sobra para pagar as dívidas, e para de fazer conta de cabeça. Ele não negocia por você, mas te dá um plano.</p></details>
+ <details><summary>Já tentei me organizar e larguei. Por que agora seria diferente?</summary><p>Porque não é aquela planilha em branco que dá preguiça. Ela já vem pronta, com categorias e painel, e pede só uns 15 minutos por semana.</p></details>
  <details><summary>Funciona no celular?</summary><p>Sim. Abre no app do Excel ou do Google Planilhas, no celular ou no computador.</p></details>
- <details><summary>É mensalidade?</summary><p>Não. É pagamento único.</p></details>
- <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, você recebe o acesso por e-mail.</p></details>
- <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Pede o reembolso e recebe 100% de volta.</p></details>
+ <details><summary>É mensalidade? Vem cobrança depois?</summary><p>Não. É pagamento único. Você paga uma vez e não vem nenhuma cobrança depois.</p></details>
+ <details><summary>Como eu recebo?</summary><p>Assim que o pagamento é aprovado, você recebe o acesso no seu e-mail. Leva poucos minutos.</p></details>
+ <details><summary>Isso é confiável? É seguro comprar?</summary><p>Sim. O pagamento é feito por uma plataforma de pagamento segura, e você tem 7 dias de garantia.</p></details>
+ <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Pede o reembolso e recebe 100% do dinheiro de volta, sem perguntas.</p></details>
  <a class="btn" href="#planos" style="margin-top:20px">Quero o meu Mapa</a>
 </div></section>
 
@@ -173,5 +184,9 @@ function buy(p){var q=location.search?location.search.slice(1):'';location.href=
 (function(){var s=900,e=document.getElementById('tm');setInterval(function(){s=s>0?s-1:0;e.textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},1000)})();
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
+<script>(function(){var d=document.getElementById('dep');if(!d)return;var k=d.innerHTML;d.innerHTML=k+k+k;var p=0,stop=0,t;function go(){if(!stop){d.scrollLeft+=0.6;if(d.scrollLeft>=d.scrollWidth*2/3)d.scrollLeft-=d.scrollWidth/3}requestAnimationFrame(go)}
+function hold(){stop=1;clearTimeout(t)}function rel(){clearTimeout(t);t=setTimeout(function(){stop=0},2500)}
+['touchstart','mousedown','wheel'].forEach(function(e){d.addEventListener(e,hold,{passive:true})});['touchend','mouseup','mouseleave'].forEach(function(e){d.addEventListener(e,rel)});
+d.scrollLeft=d.scrollWidth/3;d.style.scrollSnapType='none';requestAnimationFrame(go)})()</script>
 </body>
 </html>
